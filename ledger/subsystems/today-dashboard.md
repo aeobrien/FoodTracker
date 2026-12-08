@@ -6,8 +6,8 @@ The primary screen users see every day. Shows allowance breakdown (base → earn
 
 ## Status
 
-**Current state:** Not started (Phase 2)
-**Last updated:** 2026-04-07
+**Current state:** Built. The today screen is `OpenNutriTracker/lib/features/home/home_page.dart`; `presentation/widgets/dashboard_widget.dart` shows the base and earned figures and a weekly under/over line, with macro bars and the meal list alongside. (Checked against the code 2026-12-08.)
+**Last updated:** 2026-12-08
 
 ## Connections
 
