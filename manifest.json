@@ -1,0 +1,23 @@
+{
+  "capture_finished_at_utc": "2026-12-12T03:38:43Z",
+  "capture_started_at_utc": "2026-12-12T03:38:40Z",
+  "captured_at_utc": "2026-12-12T03:38:40Z",
+  "captured_byte_estimate": 209927,
+  "captured_path_count": 30,
+  "consistency_retry_count": 0,
+  "excluded": [],
+  "github_hard_limit_bytes": 100000000,
+  "guardian_version": "2.0-sidecar",
+  "head_state": "symbolic",
+  "host": "aidans-laptop",
+  "racy_capture": false,
+  "repository_id": "FoodTracker-fa3bfd802998",
+  "schema_version": 1,
+  "snapshot_blob_threshold_bytes": 94371840,
+  "snapshot_consistency": "stable",
+  "source_branch": "main",
+  "source_head_oid": "1c929e248730ea3fee8fedc66d23c7329acb0961",
+  "source_index_sha256": "0cb5a4efa6a3fef8ee98e74ec62ef2bf00ec0a14baf2bddf16d8aeb9527b25b3",
+  "source_path": "/Users/aidan/Dev/FoodTracker",
+  "upstream_observed": "origin/main"
+}
