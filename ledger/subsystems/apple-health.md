@@ -6,8 +6,8 @@ Reads Active Energy Burned from HealthKit to calculate exercise-adjusted calorie
 
 ## Status
 
-**Current state:** Built. `OpenNutriTracker/lib/core/data/data_source/health_data_source.dart` asks for permission and reads Active Energy Burned and Weight from Apple Health (last changed 2 Sep 2026). Not confirmed in code: the configurable 75% multiplier described below. (Checked 2026-12-08.)
-**Last updated:** 2026-12-08
+**Current state:** Built. `OpenNutriTracker/lib/core/data/data_source/health_data_source.dart` asks for permission and reads Active Energy Burned and Weight from Apple Health (last changed 2 Sep 2026). The configurable multiplier is in code: `getExerciseMultiplier()` in `OpenNutriTracker/lib/core/data/repository/config_repository.dart` defaults to 0.75 and `setExerciseMultiplier()` changes it; `get_health_usecase.dart` applies it. (Checked 2026-12-12 against GitHub main and household-release-1; the 8 Dec note that it was not in code was wrong.)
+**Last updated:** 2026-12-12
 
 ## Connections
 

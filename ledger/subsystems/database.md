@@ -7,7 +7,7 @@ The data layer — migrated from Hive to drift (type-safe SQLite) in Phase 5. Pr
 ## Status
 
 **Current state:** Complete (Phase 5)
-**Last updated:** 2026-04-07
+**Last updated:** 2026-12-12
 
 ## Connections
 
@@ -17,7 +17,7 @@ The data layer — migrated from Hive to drift (type-safe SQLite) in Phase 5. Pr
 
 ## Design Notes
 
-- Tables: food_items, log_entries, daily_stats, config, user_profile, user_activities, recipes, recipe_ingredients, outbox_items, label_captures, own_rows
+- Tables: food_items, log_entries, daily_stats, config, user_profile, user_activities, recipes, recipe_ingredients, outbox_items, label_captures, own_rows (all 11 checked against `OpenNutriTracker/lib/core/data/drift/app_database.dart`, schema version 10, 2026-12-12)
 - FTS5 index on food_items.name for local search
 - Timestamps stored as UTC, day boundary applied in queries
 - Food items referenced by ID in log entries, with computed nutrition snapshot for historical accuracy
