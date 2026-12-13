@@ -6,8 +6,8 @@ The features that make logging fast and frictionless — portion memory, quick i
 
 ## Status
 
-**Current state:** Not started (Phase 3)
-**Last updated:** 2026-04-07
+**Current state:** Built (Phase 8, 22 Feb 2026; quick-add draft persistence added 16 Jun 2026). Favourites and recents are on the add-meal screen (`OpenNutriTracker/lib/features/add_meal/presentation/add_meal_screen.dart`); swipe-to-delete is in `lib/core/presentation/widgets/intake_card.dart`.
+**Last updated:** 2026-12-13
 
 ## Connections
 
