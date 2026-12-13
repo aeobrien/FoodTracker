@@ -6,17 +6,17 @@
 
 **Lane:** personal
 **Phase:** Stage 2 — Feature Development (Phase 6 next)
-**Last updated:** 2026-04-07
+**Last updated:** 2026-12-13
 
 ## Subsystems
 
 | Subsystem | Status | Doc |
 |-----------|--------|-----|
-| Core Domain | Not started (Phase 6) | [link](subsystems/core-domain.md) |
-| Today Dashboard | Not started (Phase 7) | [link](subsystems/today-dashboard.md) |
-| Friction Foundations | Not started (Phase 8) | [link](subsystems/friction-foundations.md) |
-| Apple Health | Not started (Phase 9) | [link](subsystems/apple-health.md) |
-| Claude API Integration | Not started (Phase 11) | [link](subsystems/claude-api-integration.md) |
+| Core Domain | Built (Phase 6, Feb 2026) | [link](subsystems/core-domain.md) |
+| Today Dashboard | Built (Phase 7, Feb 2026) | [link](subsystems/today-dashboard.md) |
+| Friction Foundations | Built (Phase 8, Feb 2026) | [link](subsystems/friction-foundations.md) |
+| Apple Health | Built (Phase 9, Feb 2026) | [link](subsystems/apple-health.md) |
+| Claude API Integration | Built (Phases 11–12, Feb 2026; label scan uses OpenAI) | [link](subsystems/claude-api-integration.md) |
 | Database (drift/SQLite) | Complete (Phase 5) | [link](subsystems/database.md) |
 
 ## Key Decisions

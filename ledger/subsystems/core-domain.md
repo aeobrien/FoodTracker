@@ -6,8 +6,8 @@ Pure calculation engine for the app — allowance model, macro scaling, day boun
 
 ## Status
 
-**Current state:** Not started (Phase 1 — next to implement)
-**Last updated:** 2026-04-07
+**Current state:** Built (Phase 6, 21 Feb 2026). The calculation code is in `OpenNutriTracker/lib/core/utils/calc/` (for example `calorie_goal_calc.dart`, `macro_calc.dart`). The "pure, no database" rule below applies to these calculation functions; the use cases in `lib/core/domain/usecase/` that call them do read repositories.
+**Last updated:** 2026-12-13
 
 ## Connections
 

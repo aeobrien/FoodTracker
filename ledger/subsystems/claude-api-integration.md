@@ -2,12 +2,12 @@
 
 ## Overview
 
-LLM-powered features: nutrition label extraction from photos and recipe creation from text/URLs. Uses Claude API with user's own API key. Designed as an optional enhancer — core logging never depends on it.
+LLM-powered features: nutrition label extraction from photos and recipe creation from text/URLs. Both use the user's own API key, but two providers: label scan calls OpenAI (`gpt-4o-mini`, `lib/features/label_scan/data/data_source/openai_data_source.dart`) and the recipe builder calls Claude (`lib/features/recipes/data/data_source/claude_recipe_data_source.dart`). Designed as an optional enhancer — core logging never depends on it.
 
 ## Status
 
-**Current state:** Not started (Phase 6)
-**Last updated:** 2026-04-07
+**Current state:** Built (Phase 11 label scan and Phase 12 recipe builder, 24 Feb 2026; label-scan fallbacks finished 16 Jun 2026).
+**Last updated:** 2026-12-13
 
 ## Connections
 
