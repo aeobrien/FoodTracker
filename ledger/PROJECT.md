@@ -5,8 +5,8 @@
 ## Status
 
 **Lane:** personal
-**Phase:** Stage 2 — Feature Development (Phase 6 next)
-**Last updated:** 2026-12-13
+**Phase:** Stage 2 — Feature Development (Phases 1, 3, 5, 6 done; Phase 7 recipes in progress, see ROADMAP.md)
+**Last updated:** 2026-12-15
 
 ## Subsystems
 
@@ -36,5 +36,7 @@ See [decisions/LOG.md](decisions/LOG.md) for the full decision log.
 - Are Phases 4 and 5 fully verified on device?
 
 ## Notes
+
+Household sync, shopping, meal planning and voice capture (`lib/features/household`, `shopping`, `plan`, `said`) exist only on the `household-release-1` branch of OpenNutriTracker (186 commits ahead of its main, checked 2026-12-15), so they are not listed above as built.
 
 Extensive existing documentation: vision statement, technical brief, workflow guide, and detailed roadmap already exist at the project root. The ledger ROADMAP.md is a migration of the existing ROADMAP.md into ledger format.
